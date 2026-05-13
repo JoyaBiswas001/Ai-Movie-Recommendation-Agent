@@ -1,0 +1,23 @@
+# Environment variables (contains API keys - never upload!)
+.env
+ghkey.txt
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyc
+.Python
+
+# Streamlit cache
+.streamlit/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# Operating system files
+.DS_Store
+
+# Claude AI files
+.claude/
